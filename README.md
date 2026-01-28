@@ -21,4 +21,4 @@ I’m a Business Analyst with a strong product mindset, focused on building data
 ---
 [![](https://visitcount.itsvg.in/api?id=shashankkallahallisuresh&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --># Shashank-
+
